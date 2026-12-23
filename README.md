@@ -92,9 +92,9 @@ Queued and shipped projects never score.
 
 ## 03 Your data
 
-Everything is in one folder on your computer: `~/.departures/`.
+Everything is in one folder on your computer: `~/.departures/`, or the folder you set in `DEPARTURES_HOME`.
 
-**It backs itself up.** On each day you use it, it saves a checked copy if anything changed. It keeps the newest 14.
+**It backs itself up.** The first time you use it each day, it saves a checked copy if anything changed. Later edits wait for the next day. It keeps the newest 14.
 
 **Nothing is deleted.** Archive hides a card. You can bring it back from the ARCHIVED filter.
 
@@ -154,4 +154,4 @@ They need to be on the same network as you. You can remove a link at any time.
 
 ### License
 
-MIT.
+**MIT.** There is no license file in the repo yet.
